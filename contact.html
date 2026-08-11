@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | LAZA Holdings Limited</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="brand" href="index.html" aria-label="LAZA Holdings Limited home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" role="img"><path class="mark-roof" d="M12 31 32 14l20 17"></path><path class="mark-frame" d="M18 30v20h28V30"></path><path class="mark-circuit" d="M22 42h9v-9h11"></path><circle class="mark-node" cx="22" cy="42" r="3"></circle><circle class="mark-node" cx="42" cy="33" r="3"></circle><path class="mark-signal" d="M24 52h16"></path></svg></span><span><strong>LAZA Holdings Limited</strong><small>Technology. Capital. Housing.</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="it-supply.html" data-page="it">IT Supply</a>
+      <a href="lending.html" data-page="lending">Money Lending</a>
+      <a href="real-estate.html" data-page="real-estate">Real Estate</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-section full-contact">
+      <div class="reveal">
+        <p class="eyebrow">Contact LAZA Holdings Limited</p>
+        <h1>Tell us what you need supplied, financed, or rented.</h1>
+        <p>Use this form to request IT items, ask about lending options, or check accommodation availability.</p>
+      </div>
+
+      <form class="contact-form reveal">
+        <label>Full name<input type="text" name="name" placeholder="Your name"></label>
+        <label>Phone or email<input type="text" name="contact" placeholder="How we can reach you"></label>
+        <label>Service needed
+          <select name="service">
+            <option>IT equipment supply</option>
+            <option>Money lending</option>
+            <option>Accommodation rental</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="6" placeholder="List products, loan request, or rental details"></textarea></label>
+        <button class="button primary" type="submit">Send Inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>LAZA Holdings Limited</span><span>IT Supply | Money Lending | Real Estate</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
